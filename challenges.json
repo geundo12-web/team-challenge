@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Asia/Seoul",
+  "challenges": {
+    "2027-01": {
+      "year": 2027,
+      "month": 1,
+      "title": "우리의 1월",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
+      "quote": "나를 죽이지 못 하는 고통은,\n나를 더 강하게 만든다.",
+      "fines": { "failed": 2000, "absent": 5000 },
+      "editablePastDays": 1,
+      "participants": [
+        {
+          "id": "geunje",
+          "name": "근제",
+          "goal": "아침 달리기 10분 이상 · 주 6일",
+          "memo": "예: 아침 달리기 15분 완료",
+          "weeklyExerciseDays": 6,
+          "weeklyRestLimit": 1,
+          "autoPassDays": []
+        },
+        {
+          "id": "mingyeong",
+          "name": "민경",
+          "goal": "등 운동 최소 1세트 이상 · 주 5일",
+          "memo": "예: 등 운동 3세트 완료",
+          "weeklyExerciseDays": 5,
+          "weeklyRestLimit": 2,
+          "autoPassDays": []
+        },
+        {
+          "id": "jaeseon",
+          "name": "재선",
+          "goal": "평일 · 아침 산책 20분 이상",
+          "memo": "예: 아침 산책 25분 완료",
+          "weeklyExerciseDays": 5,
+          "weeklyRestLimit": 0,
+          "autoPassDays": [0, 6]
+        },
+        {
+          "id": "geundo",
+          "name": "근도",
+          "goal": "평일 · 푸쉬업 50개 + 플랭크 1분 이상",
+          "memo": "예: 푸쉬업 50개 / 플랭크 1분 30초 완료",
+          "weeklyExerciseDays": 5,
+          "weeklyRestLimit": 0,
+          "autoPassDays": [0, 6]
+        }
+      ]
+    }
+  },
+  "legacyChallenges": {
+    "2026-07": { "title": "2026년 7~8월 챌린지", "url": "https://geundo12-web.github.io/team-challenge-2026/" },
+    "2026-08": { "title": "2026년 7~8월 챌린지", "url": "https://geundo12-web.github.io/team-challenge-2026/" },
+    "2026-09": { "title": "우리의 9월", "url": "https://geundo12-web.github.io/team-challenge-2026-september/" },
+    "2026-10": { "title": "우리의 10월", "url": "https://geundo12-web.github.io/team-challenge-2026-october/" },
+    "2026-11": { "title": "우리의 11월", "url": "https://geundo12-web.github.io/team-challenge-2026-november/" },
+    "2026-12": { "title": "우리의 12월", "url": "https://geundo12-web.github.io/team-challenge-2026-december/" }
+  }
+}
